@@ -1,0 +1,18 @@
+From: "PayPal Security" <service@paypa1-secure-login.xyz>
+Reply-To: <collect@mailbox-harvest.top>
+To: victim@example.com
+Subject: URGENT: Your account will be closed - verify your account immediately
+Authentication-Results: mx.example.com; spf=fail smtp.mailfrom=paypa1-secure-login.xyz; dkim=none; dmarc=fail
+Return-Path: <bounce@other-host.example.net>
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>Dear customer,</p>
+<p>We detected unusual activity. Your account has been locked.
+Action required within 24 hours or your account will be closed.</p>
+<p>Please confirm your identity and update your payment details:</p>
+<p><a href="http://192.0.2.45/paypal/login.php">https://www.paypal.com/verify</a></p>
+<p>Or use this link: <a href="https://bit.ly/3xAmple">Sign in now</a></p>
+<p>PayPal Security Team</p>
+</body></html>

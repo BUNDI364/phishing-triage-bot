@@ -1,0 +1,20 @@
+From: "Accounts Dept" <accounts@invoices-portal.example.org>
+To: finance@example.com
+Subject: Final notice: unpaid invoice
+Authentication-Results: mx.example.com; spf=softfail; dkim=fail; dmarc=fail
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="BOUND"
+
+--BOUND
+Content-Type: text/plain; charset="utf-8"
+
+Your invoice is overdue. Open the attached file immediately and enter your
+password to view it. This is your last warning.
+
+--BOUND
+Content-Type: application/octet-stream; name="invoice_2026.pdf.exe"
+Content-Disposition: attachment; filename="invoice_2026.pdf.exe"
+Content-Transfer-Encoding: base64
+
+VGhpcyBpcyBhIGhhcm1sZXNzIHBsYWNlaG9sZGVyLCBub3QgYSByZWFsIGV4ZWN1dGFibGUu
+--BOUND--

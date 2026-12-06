@@ -1,0 +1,15 @@
+From: GitHub <noreply@github.com>
+To: student@example.com
+Subject: Your weekly repository digest
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=github.com; dkim=pass header.d=github.com; dmarc=pass header.from=github.com
+Return-Path: <noreply@github.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hello,
+
+Here is your weekly summary of activity on repositories you follow.
+View your dashboard at https://github.com/dashboard
+
+Thanks,
+The GitHub team

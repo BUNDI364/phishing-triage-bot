@@ -1,0 +1,27 @@
+=== samples/phish_paypal.eml ===
+Subject : URGENT: Your account will be closed - verify your account immediately
+From    : PayPal Security <service@paypa1-secure-login.xyz>
+Score   : 100/100  🔴 HIGH RISK
+
+Findings:
+  [+25] link_text_mismatch: Link text shows 'paypal.com' but actually goes to '192.0.2.45'.
+  [+25] lookalike_domain: 'paypa1-secure-login.xyz' contains the brand 'paypal' but is not an official domain.
+  [+20] dmarc_fail: DMARC result was 'fail'.
+  [+20] reply_to_mismatch: Reply-To domain (mailbox-harvest.top) differs from From domain (paypa1-secure-login.xyz).
+  [+20] display_name_spoof: Display name mentions 'paypal' but the address is from paypa1-secure-login.xyz.
+  [+20] ip_address_url: Link points to a raw IP address: 192.0.2.45
+  [+15] spf_fail: SPF result was 'fail'.
+  [+15] dkim_none: DKIM result was 'none'.
+  [+15] urgency_language: Pressure or urgency wording: urgent, immediately, action required, within 24 hours.
+  [+15] credential_request: Mentions sensitive info or login actions: sign in, confirm your identity, update your payment.
+  [+10] return_path_mismatch: Return-Path domain (example.net) differs from From domain (paypa1-secure-login.xyz).
+  [+10] urgency_plus_credentials: Combines urgency with a request involving credentials or payment.
+  [+10] url_shortener: Link uses a URL shortener: bit.ly
+  [+ 5] insecure_http: Link does not use HTTPS: 192.0.2.45
+
+Links found (2):
+  - http://192.0.2.45/paypal/login.php
+  - https://bit.ly/3xAmple
+
+Note: heuristic triage only. Verify with a human analyst before acting.
+
